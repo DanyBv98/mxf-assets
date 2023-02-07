@@ -26,8 +26,9 @@ void mxf::AssetPacker::compile(const std::string& outputPath)
 	{
 		const auto& file = this->_fileList[index];
 
-		write(outputFile, file.alias.size());
-		write(outputFile, file.alias.c_str(), file.alias.size());
+		uint32_t aliasSize = file.alias.size();
+		write(outputFile, aliasSize);
+		write(outputFile, file.alias.c_str(), aliasSize);
 
 		uint32_t fileSize = 0; // will be completed later by seeking
 		metadataPositions[index].fileSize = outputFile.tellp();

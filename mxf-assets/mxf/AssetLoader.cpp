@@ -21,9 +21,7 @@ void mxf::AssetLoader::load(const std::string& filePath)
 		std::string name;
 		name.resize(nameSize);
 
-		std::cout << _inputFile.tellg() << std::endl;
 		this->read<char>(name.data(), nameSize);
-		std::cout << _inputFile.tellg() << std::endl;
 
 		const uint32_t fileSize = this->read<uint32_t>();
 		const uint32_t fileCrc = this->read<uint32_t>();

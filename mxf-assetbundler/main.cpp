@@ -10,7 +10,7 @@ namespace fs = std::filesystem;
 
 int main(int argc, char* argv[])
 {
-	argparse::ArgumentParser program("asset_bundler");
+	argparse::ArgumentParser program("mxf-assetbundler");
 
 	program.add_argument("input_path")
 		.help("This should be a directory if packing or a content file if unpacking.");
