@@ -1,11 +1,14 @@
 #include "AssetPacker.h"
 #include <iostream>
 #include "Crc32.h"
+#include <regex>
 
 void mxf::AssetPacker::addFile(const std::string& filePath, std::string alias)
 {
-	if (alias.size() == 0)
+	if (alias.empty())
 		alias = filePath;
+	
+	alias = std::regex_replace(alias, std::regex(R"(\\)"), R"(/)");
 	this->_fileList.emplace_back(filePath, alias);
 }
 
