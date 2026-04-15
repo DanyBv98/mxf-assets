@@ -3,6 +3,8 @@
 #include "Crc32.h"
 #include <regex>
 
+const uint32_t mxf::AssetPacker::bufferSize;
+
 void mxf::AssetPacker::addFile(const std::string& filePath, std::string alias)
 {
 	if (alias.empty())

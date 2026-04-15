@@ -1,9 +1,12 @@
 #include "AssetLoader.h"
 #include <iostream>
 #include <filesystem>
+#include <algorithm>
 #include "Crc32.h"
 
 namespace fs = std::filesystem;
+
+const uint32_t mxf::AssetLoader::bufferSize;
 
 void mxf::AssetLoader::load(const std::string& filePath)
 {
