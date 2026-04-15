@@ -2,6 +2,7 @@
 #include <vector>
 #include <string>
 #include <fstream>
+#include <cstdint>
 #include "dll.h"
 
 namespace mxf
@@ -26,7 +27,7 @@ namespace mxf
 		};
 
 
-		const static int bufferSize = 1048576;
+		const static uint32_t bufferSize = 1048576;
 
 		template <typename T>
 		static void write(std::ofstream& outputStream, T object, size_t size = 0, typename std::enable_if<std::is_const<T>::value>::type* = 0);
