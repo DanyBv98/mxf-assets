@@ -40,6 +40,35 @@ mxf-assetbundler --unpack /path/to/bundle.mxa /path/to/output/directory
 mxf-assetbundler --list-files /path/to/bundle.mxa
 ```
 
+## Building
+
+### Prerequisites
+
+- CMake 3.16 or later
+- C++17 compatible compiler
+- Git (for fetching dependencies)
+
+### Build Steps
+
+```bash
+# Clone the repository
+git clone <repository-url>
+cd mxf-assets
+
+# Create build directory
+mkdir build
+cd build
+
+# Configure with CMake
+cmake ..
+
+# Build
+make
+
+# Install (optional)
+make install
+```
+
 ## Usage
 
 ### Library Usage
@@ -75,7 +104,7 @@ auto textureData = loader.loadAsset("assets/texture.png");
 
 ## Dependencies
 
-- [argparse](https://github.com/p-ranav/argparse) - Command-line argument parsing
+- [argparse](https://github.com/p-ranav/argparse) - Command-line argument parsing (automatically fetched via CMake)
 
 ## API Reference
 
