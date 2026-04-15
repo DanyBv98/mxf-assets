@@ -3,6 +3,7 @@
 #include <fstream>
 #include <string>
 #include <vector>
+#include <cstdint>
 #include "dll.h"
 
 namespace mxf
